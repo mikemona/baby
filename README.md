@@ -1,2 +1,2 @@
-# ev-tracker
-Track your EV parts to estimate how long it will take to offset those emmissions
+# baby
+A shared baby tracker that lets everyone caring for your baby log feeds, naps and diapers in two taps and see what happened last, so nobody has to ask.
